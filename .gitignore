@@ -227,3 +227,9 @@ data/
 *.pkl
 *.pth
 *.pt
+
+results/own_data/
+results/a1_reproduce/per_frame_*.csv
+results.zip
+*.png
+PROJECT_CONTEXT*.txt
